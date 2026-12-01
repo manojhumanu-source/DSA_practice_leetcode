@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/manojhumanu-source/DSA_practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/manojhumanu-source/DSA_practice/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/manojhumanu-source/DSA_practice/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/manojhumanu-source/DSA_practice/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/manojhumanu-source/DSA_practice/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/manojhumanu-source/DSA_practice/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/manojhumanu-source/DSA_practice/tree/master/0136-single-number) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/manojhumanu-source/DSA_practice/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/manojhumanu-source/DSA_practice/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/manojhumanu-source/DSA_practice/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/manojhumanu-source/DSA_practice/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/manojhumanu-source/DSA_practice/tree/master/0202-happy-number) |
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/manojhumanu-source/DSA_practice/tree/master/0048-rotate-image) |
 | [0832-flipping-an-image](https://github.com/manojhumanu-source/DSA_practice/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/manojhumanu-source/DSA_practice/tree/master/0867-transpose-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/manojhumanu-source/DSA_practice/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
