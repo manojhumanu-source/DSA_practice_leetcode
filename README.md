@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/manojhumanu-source/DSA_practice/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/manojhumanu-source/DSA_practice/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/manojhumanu-source/DSA_practice/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/manojhumanu-source/DSA_practice/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/manojhumanu-source/DSA_practice/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/manojhumanu-source/DSA_practice/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/manojhumanu-source/DSA_practice/tree/master/0231-power-of-two) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/manojhumanu-source/DSA_practice/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/manojhumanu-source/DSA_practice/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/manojhumanu-source/DSA_practice/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/manojhumanu-source/DSA_practice/tree/master/0704-binary-search) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/manojhumanu-source/DSA_practice/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -219,4 +221,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/manojhumanu-source/DSA_practice/tree/master/0912-sort-an-array) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/manojhumanu-source/DSA_practice/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
