@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/manojhumanu-source/DSA_practice/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/manojhumanu-source/DSA_practice/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/manojhumanu-source/DSA_practice/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/manojhumanu-source/DSA_practice/tree/master/0278-first-bad-version) |
 | [0441-arranging-coins](https://github.com/manojhumanu-source/DSA_practice/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/manojhumanu-source/DSA_practice/tree/master/0704-binary-search) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/manojhumanu-source/DSA_practice/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -227,4 +228,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/manojhumanu-source/DSA_practice/tree/master/0069-sqrtx) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/manojhumanu-source/DSA_practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
