@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/manojhumanu-source/DSA_practice/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/manojhumanu-source/DSA_practice/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/manojhumanu-source/DSA_practice/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/manojhumanu-source/DSA_practice/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/manojhumanu-source/DSA_practice/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/manojhumanu-source/DSA_practice/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/manojhumanu-source/DSA_practice/tree/master/0136-single-number) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/manojhumanu-source/DSA_practice/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/manojhumanu-source/DSA_practice/tree/master/0049-group-anagrams) |
 | [0202-happy-number](https://github.com/manojhumanu-source/DSA_practice/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/manojhumanu-source/DSA_practice/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/manojhumanu-source/DSA_practice/tree/master/0219-contains-duplicate-ii) |
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/manojhumanu-source/DSA_practice/tree/master/0008-string-to-integer-atoi) |
 | [0020-valid-parentheses](https://github.com/manojhumanu-source/DSA_practice/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/manojhumanu-source/DSA_practice/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/manojhumanu-source/DSA_practice/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/manojhumanu-source/DSA_practice/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/manojhumanu-source/DSA_practice/tree/master/0242-valid-anagram) |
@@ -85,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/manojhumanu-source/DSA_practice/tree/master/0049-group-anagrams) |
 | [0215-kth-largest-element-in-an-array](https://github.com/manojhumanu-source/DSA_practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/manojhumanu-source/DSA_practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/manojhumanu-source/DSA_practice/tree/master/0242-valid-anagram) |
