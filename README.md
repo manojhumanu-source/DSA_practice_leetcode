@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/manojhumanu-source/DSA_practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/manojhumanu-source/DSA_practice/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/manojhumanu-source/DSA_practice/tree/master/0035-search-insert-position) |
+| [0042-trapping-rain-water](https://github.com/manojhumanu-source/DSA_practice/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/manojhumanu-source/DSA_practice/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/manojhumanu-source/DSA_practice/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/manojhumanu-source/DSA_practice/tree/master/0053-maximum-subarray) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/manojhumanu-source/DSA_practice/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/manojhumanu-source/DSA_practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/manojhumanu-source/DSA_practice/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/manojhumanu-source/DSA_practice/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/manojhumanu-source/DSA_practice/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/manojhumanu-source/DSA_practice/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/manojhumanu-source/DSA_practice/tree/master/0189-rotate-array) |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/manojhumanu-source/DSA_practice/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/manojhumanu-source/DSA_practice/tree/master/0053-maximum-subarray) |
 | [0120-triangle](https://github.com/manojhumanu-source/DSA_practice/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/manojhumanu-source/DSA_practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -141,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/manojhumanu-source/DSA_practice/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/manojhumanu-source/DSA_practice/tree/master/0042-trapping-rain-water) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/manojhumanu-source/DSA_practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
@@ -265,4 +269,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/manojhumanu-source/DSA_practice/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0206-reverse-linked-list](https://github.com/manojhumanu-source/DSA_practice/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/manojhumanu-source/DSA_practice/tree/master/0876-middle-of-the-linked-list) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/manojhumanu-source/DSA_practice/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
